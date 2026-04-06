@@ -1,0 +1,222 @@
+<!DOCTYPE html><html dir="rtl" lang="he"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700&amp;family=Great+Vibes&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed": "#2f1501",
+                    "surface": "#fbf9f5",
+                    "surface-container": "#efeeea",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-fixed": "#221a0e",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-high": "#eae8e4",
+                    "error-container": "#ffdad6",
+                    "outline-variant": "#d0c5af",
+                    "inverse-surface": "#30312e",
+                    "on-secondary": "#ffffff",
+                    "secondary": "#675d4d",
+                    "on-error-container": "#93000a",
+                    "secondary-fixed": "#f0e0cc",
+                    "on-secondary-container": "#6e6353",
+                    "secondary-fixed-dim": "#d3c4b1",
+                    "on-surface": "#1b1c1a",
+                    "surface-dim": "#dbdad6",
+                    "primary-fixed": "#ffdea5",
+                    "on-primary-fixed": "#261900",
+                    "inverse-primary": "#e9c176",
+                    "tertiary": "#7c5639",
+                    "surface-container-highest": "#e4e2de",
+                    "on-tertiary-fixed-variant": "#613f24",
+                    "primary-container": "#d4ad65",
+                    "on-tertiary-container": "#5f3d22",
+                    "on-primary-fixed-variant": "#5d4201",
+                    "surface-variant": "#e4e2de",
+                    "on-primary-container": "#5b4000",
+                    "on-secondary-fixed-variant": "#4f4537",
+                    "surface-tint": "#775a19",
+                    "background": "#fbf9f5",
+                    "error": "#ba1a1a",
+                    "on-background": "#1b1c1a",
+                    "surface-container-low": "#f5f3ef",
+                    "surface-bright": "#fbf9f5",
+                    "on-primary": "#ffffff",
+                    "inverse-on-surface": "#f2f0ed",
+                    "primary-fixed-dim": "#e9c176",
+                    "outline": "#7f7663",
+                    "tertiary-fixed": "#ffdcc4",
+                    "primary": "#775a19",
+                    "tertiary-container": "#d9a986",
+                    "tertiary-fixed-dim": "#efbc98",
+                    "on-surface-variant": "#4d4635",
+                    "on-error": "#ffffff",
+                    "secondary-container": "#f0e0cc"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Heebo", "sans-serif"],
+                    "body": ["Heebo", "sans-serif"],
+                    "label": ["Heebo", "sans-serif"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            height: 100vh;
+            overflow: hidden;
+        }
+        main {
+            height: calc(100vh - 64px - 84px); /* Header and Footer height */
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        #nav-drawer {
+            transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        #nav-drawer.closed {
+            transform: translateX(100%);
+        }
+        #nav-overlay.hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed antialiased overflow-hidden">
+<!-- Navigation Drawer Overlay -->
+<div class="fixed inset-0 bg-black/40 z-[60] hidden transition-opacity duration-300" id="nav-overlay"></div>
+<!-- Navigation Drawer -->
+<aside class="fixed top-0 right-0 h-full w-72 bg-surface-container-low z-[70] shadow-2xl closed overflow-y-auto" id="nav-drawer">
+<div class="flex flex-col h-full">
+<div class="p-6 flex justify-between items-center border-b border-outline-variant/30">
+<h3 class="font-headline text-lg font-bold text-primary" style="">תפריט</h3>
+<button class="p-2 hover:bg-black/5 rounded-full transition-colors" onclick="toggleDrawer()" style="">
+<span class="material-symbols-outlined text-on-surface-variant" style="">close</span>
+</button>
+</div>
+<nav class="flex-grow p-4 space-y-2">
+<a class="flex items-center gap-4 p-4 rounded-xl hover:bg-primary-container/20 text-on-surface font-headline transition-colors" href="#" style="">
+<span class="material-symbols-outlined text-primary" style="">photo_library</span>
+<span class="" style="">אלבום התמונות שלי</span>
+</a>
+<a class="flex items-center gap-4 p-4 rounded-xl hover:bg-primary-container/20 text-on-surface font-headline transition-colors" href="#" style="">
+<span class="material-symbols-outlined text-primary" style="">favorite</span>
+<span class="" style="">אלבום של הזוג</span>
+</a>
+<div class="border-t border-outline-variant/20 my-2"></div>
+<a class="flex items-center gap-4 p-4 rounded-xl hover:bg-error-container/20 text-error font-headline transition-colors" href="#" style="">
+<span class="material-symbols-outlined" style="">logout</span>
+<span class="" style="">התנתק</span>
+</a>
+</nav>
+<div class="p-6 text-center">
+<p class="text-xs text-on-surface-variant opacity-60" style="">© 2026 דורון וחן</p>
+</div>
+</div>
+</aside>
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky z-50 bg-background dark:bg-stone-950 flex justify-between items-center px-6 py-4 flex-row">
+<div class="flex items-center gap-4">
+<button class="hover:opacity-80 transition-opacity p-1" onclick="toggleDrawer()" style="">
+<span class="material-symbols-outlined text-[#775a19]" style="">menu</span>
+</button>
+</div>
+<h1 class="font-headline text-xl tracking-tight text-[#775a19] font-bold italic" style="font-family: &quot;Noto Serif&quot;, serif;">החתונה של דורון וחן</h1>
+<a class="w-10 h-10 rounded-full overflow-hidden border-2 border-outline-variant/30 hover:opacity-80 transition-opacity flex items-center justify-center" href="{{DATA:SCREEN:SCREEN_28}}" style="">
+<img alt="Profile Photo" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCL-pKVVluhq9tP1YhO9piaMe7yn601a0bBh8rT1eD8xGZPni2cQyhcKrbuu3zvZGcdl7iHkA_a72ElpRXx8vCtT8A4YHtQSJFkStOFtIJXlUnuYOYDZmncQTZS0LkRZ3NYezeJK8adaB0x6tyu8DP1rFBz96002oCQIYqoNGadxd5infX-WpguCb0H0X_ljNVJDzmI-_7WQ0tK4ghpwrlzshdv1Ah3GQIlvWyNYfT2FhCGgp6QVOkMdm9uZOfLoJsaqeR6qQF_lW0" style="">
+</a>
+</header>
+<main class="px-4 max-w-4xl mx-auto py-2">
+<!-- Hero Section -->
+<section class="text-center flex flex-col items-center">
+<span class="block text-3xl font-light text-primary mb-1" style="font-family: &quot;Great Vibes&quot;, cursive;">16.06.26</span>
+<h2 class="font-headline text-3xl text-primary mb-1 leading-tight font-bold" style="">נשתף יחד את הרגעים היפים</h2>
+<p class="text-on-surface-variant text-sm px-4" style="">מוזמנים להעלות ולשתף את התמונות שלכם מהערב המרגש שלנו.</p>
+</section>
+<!-- Main Image -->
+<div class="flex-grow flex items-center justify-center min-h-0 my-2">
+<div class="rounded-xl overflow-hidden relative w-full h-full max-h-[35vh] bg-black/5">
+<img alt="Wedding Moment" class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0uhoM1x4QZ1fRGTkVXMobCB-R_fmTUsfwWOl4YntlRkOYqzWmNYmzer2pQMgMzcAPtZePEFUNQWnUa_nNOTR-4i_fb_xwADlhto0JI3v5lfRBMIgn0wFhjozp0hL4PZH2sD7hXQsDkc6SrmpTx15slekG_YbJ-5lrmcHj16v6JwGruI07yBRiMtno2noKuacdoRYskKx_1j_Sk53SYbmVsyyOSsGBW3maCb1dr-GN4LCEKO2hGZDxv-AUvJsxcA2gZx0vJeVNAim6g" style="">
+</div>
+</div>
+<!-- Category Sections -->
+<section class="mb-4">
+<div class="grid grid-cols-3 gap-3">
+<!-- Category 1: Chuppah -->
+<div class="flex flex-col gap-1">
+<div class="aspect-square rounded-2xl overflow-hidden relative shadow-sm border border-outline-variant/20">
+<img alt="חופה" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uhyqUMNgaTfS-fcs37QDn7g-Blb6PNHiCyUK7rU6EknnBoFv7DrmCqTyyCnUIGtyGCyyTxc1amZplmBz2z5prA4023kPcBjb0uORIjpKdcNVXls3AXj8KYUi59UQ_oPELChgUzrxr3W0IAwpDXxkMgu8PbOMOXeoG77rgpl0DreJ0Lw3Pi3jWdRvrNH3D8_X5SgRLi42mlUZLAbOdRXC-tC6RW8dMOFkfoXIQT_tu_mD8Uc0T2yfNs9AlNQT-QvwFe54vVOoytS" style="">
+<div class="absolute inset-0 bg-black/5"></div>
+</div>
+<span class="text-center font-bold text-xs text-on-surface" style="">חופה</span>
+</div>
+<!-- Category 2: Reception -->
+<div class="flex flex-col gap-1">
+<div class="aspect-square rounded-2xl overflow-hidden relative shadow-sm border border-outline-variant/20">
+<img alt="קבלת פנים" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0ugCMXPWNG1vUFBOLkj0bLvyPm2ETRtWvmUG99kGLOF-Qng3ipP8CepBhHSeG5zFZbHbFrioykA7K_Grvfjm2NB3aulkICKqK5VVLB_cRf12uuTyayz5ZSB4QJ0q3RJCjEGSxdHEuMIcdvZ_rRtHhOAg_lXiOi-np71gH-EElPYl49GtYvzJNUpiVpOTtlkYnPAjzewrfOb07gOeQKWYrN6wQnP4OsIprbcC48RZ7AXFyJqQ1JZRz5TB3mPaZm_CNfdOnT28oFbxZw" style="">
+<div class="absolute inset-0 bg-black/5"></div>
+</div>
+<span class="text-center font-bold text-xs text-on-surface" style="">קבלת פנים</span>
+</div>
+<!-- Category 3: Party -->
+<div class="flex flex-col gap-1">
+<div class="aspect-square rounded-2xl overflow-hidden relative shadow-sm border border-outline-variant/20">
+<img alt="מסיבה" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0ug4B4grXqrX0-zeDtTWvXTwCbekaEx-vS6FLXSrrigvB25qFai0MjH-LcNNwpfOMy6tpSEqe6FtU1hTGxxjB6qkkJgvOm5XkeLRB-XwaudYw3Hiu49R4q2x4TWm0Vrwo8nO-6U6AzSEPUlhoGJwxfNsHp_gDQK7T7lLYN3eFZaClOIsGS0z0iBcqXvUKv3RB4g36LFwPb4ISkvjSEM4Y3--o8YaMGlFxLy-0F4evTes5FMsCxutoIW7geNgT4lsDQUPvcMGbgbFDg" style="">
+<div class="absolute inset-0 bg-black/5"></div>
+</div>
+<span class="text-center font-bold text-xs text-on-surface" style="">מסיבה</span>
+</div>
+</div>
+</section>
+</main>
+<!-- Floating Action Button (FAB) -->
+<div class="fixed bottom-24 right-6 z-50">
+<button class="w-14 h-14 rounded-2xl bg-primary text-on-primary shadow-xl flex items-center justify-center hover:scale-105 active:scale-95 transition-all focus:outline-none" style="">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: &quot;FILL&quot; 1;">photo_camera</span>
+</button>
+</div>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 rounded-t-3xl bg-white/90 backdrop-blur-xl border-t border-[#d0c5af]/15 shadow-[0_-8px_24px_rgba(119,90,25,0.06)]">
+<div class="flex flex-row-reverse justify-around items-center px-4 pb-6 pt-2 w-full"><!-- Active Tab: Story -->
+<a class="flex flex-col items-center justify-center bg-primary text-on-primary rounded-xl px-5 py-2 transition-all" href="{{DATA:SCREEN:SCREEN_35}}" style="">
+<span class="material-symbols-outlined" style="">photo_library</span>
+<span class="text-[12px] font-bold leading-tight" style="">Story</span>
+</a>
+<!-- Inactive Tab: העלאה -->
+<a class="flex flex-col items-center justify-center text-[#7c5639] opacity-70 p-2 hover:scale-105 transition-all" href="#" style="">
+<span class="material-symbols-outlined" style="">add_circle</span>
+<span class="text-[12px] font-medium leading-tight" style="">העלאה</span>
+</a>
+<!-- Inactive Tab: הפריטים שלי -->
+<a class="flex flex-col items-center justify-center text-[#7c5639] opacity-70 p-2 hover:scale-105 transition-all" href="#" style="">
+<span class="material-symbols-outlined" style="">info</span>
+<span class="text-[12px] font-medium leading-tight" style="">הפריטים שלי</span>
+</a></div>
+</nav>
+<script>
+    function toggleDrawer() {
+        const drawer = document.getElementById('nav-drawer');
+        const overlay = document.getElementById('nav-overlay');
+        drawer.classList.toggle('closed');
+        overlay.classList.toggle('hidden');
+    }
+
+    document.getElementById('nav-overlay').addEventListener('click', toggleDrawer);
+</script>
+</body></html>

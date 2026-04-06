@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="he"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@100;200;300;400;500;600;700;800;900&amp;family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed": "#2f1501",
+                    "surface": "#fbf9f5",
+                    "surface-container": "#efeeea",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-fixed": "#221a0e",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-high": "#eae8e4",
+                    "error-container": "#ffdad6",
+                    "outline-variant": "#d0c5af",
+                    "inverse-surface": "#30312e",
+                    "on-secondary": "#ffffff",
+                    "secondary": "#675d4d",
+                    "on-error-container": "#93000a",
+                    "secondary-fixed": "#f0e0cc",
+                    "on-secondary-container": "#6e6353",
+                    "secondary-fixed-dim": "#d3c4b1",
+                    "on-surface": "#1b1c1a",
+                    "surface-dim": "#dbdad6",
+                    "primary-fixed": "#ffdea5",
+                    "on-primary-fixed": "#261900",
+                    "inverse-primary": "#e9c176",
+                    "tertiary": "#7c5639",
+                    "surface-container-highest": "#e4e2de",
+                    "on-tertiary-fixed-variant": "#613f24",
+                    "primary-container": "#d4ad65",
+                    "on-tertiary-container": "#5f3d22",
+                    "on-primary-fixed-variant": "#5d4201",
+                    "surface-variant": "#e4e2de",
+                    "on-primary-container": "#5b4000",
+                    "on-secondary-fixed-variant": "#4f4537",
+                    "surface-tint": "#775a19",
+                    "background": "#fbf9f5",
+                    "error": "#ba1a1a",
+                    "on-background": "#1b1c1a",
+                    "surface-container-low": "#f5f3ef",
+                    "surface-bright": "#fbf9f5",
+                    "on-primary": "#ffffff",
+                    "inverse-on-surface": "#f2f0ed",
+                    "primary-fixed-dim": "#e9c176",
+                    "outline": "#7f7663",
+                    "tertiary-fixed": "#ffdcc4",
+                    "primary": "#775a19",
+                    "tertiary-container": "#d9a986",
+                    "tertiary-fixed-dim": "#efbc98",
+                    "on-surface-variant": "#4d4635",
+                    "on-error": "#ffffff",
+                    "secondary-container": "#f0e0cc"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "1rem",
+                    "xl": "1.5rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif", "serif"],
+                    "body": ["Heebo", "sans-serif"],
+                    "label": ["Heebo", "sans-serif"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 20;
+        }
+        .soft-elevation {
+            box-shadow: 0 10px 30px -5px rgba(119, 90, 25, 0.05);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+        .premium-input {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .premium-input:focus {
+            box-shadow: 0 0 0 1px rgba(119, 90, 25, 0.1), 0 4px 12px -2px rgba(119, 90, 25, 0.05);
+        }
+        body {
+            height: 100vh;
+            height: -webkit-fill-available;
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body flex flex-col items-center justify-center overflow-hidden selection:bg-primary/20">
+<!-- Top Navigation -->
+<header class="fixed top-0 left-0 right-0 z-50 flex justify-center p-4 sm:p-6">
+<h1 class="font-headline italic text-base sm:text-lg text-primary/80 tracking-widest uppercase">החתונה של דורון וחן</h1>
+</header>
+<main class="relative w-full max-w-md px-6 py-12 flex flex-col items-center gap-4 sm:gap-6">
+<!-- Decorative Elements -->
+<div class="absolute -top-24 -right-32 w-80 h-80 bg-primary-fixed/15 rounded-full blur-[100px] opacity-50"></div>
+<div class="absolute top-1/2 -left-40 w-96 h-96 bg-tertiary-fixed/20 rounded-full blur-[120px] opacity-40"></div>
+<!-- Hero Branding Section -->
+<div class="text-center space-y-2 relative z-10">
+<div class="w-14 h-14 mx-auto rounded-full p-0.5 border border-primary/20 bg-white/50 backdrop-blur-sm overflow-hidden soft-elevation mb-2">
+<img alt="Wedding theme" class="w-full h-full object-cover rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHR3qJ3CPEt-XYqLoBIb4y52WbGaLvATNXLchnFFDj15T6nEtOBEL12tcdISfPSJbSO8rXUtrPMBag98UWtlOvwje6yC4NhporexvLT9fbUJGRqmCoPaHD5y71WWnoyFD1rNQs6xlarCICQogmzu3Nj9TIoXdZfWxCA--5X64aRI2JYhv5AJ5Ke0TrNi5DUdnmGEYeGtB2v1Kh6sUVVZKMze4t926R4YoqLA5P0Z9txQUkYhKZNGq1Wp8mCrtPhNEvYwPhfikPwp4"/>
+</div>
+<h2 class="font-body text-2xl font-light tracking-tight text-on-surface">נשמח לראותכם</h2>
+<p class="text-secondary/70 font-light text-xs tracking-wide max-w-[240px] mx-auto leading-tight">
+                הצטרפו אלינו לחגוג את הרגעים היפים ביותר ושתפו את החוויות שלכם
+            </p>
+</div>
+<!-- Sign Up Form Card -->
+<div class="w-full glass-card rounded-2xl soft-elevation p-6 sm:p-8 space-y-6 relative z-10 border border-white/40">
+<form action="#" class="space-y-6">
+<!-- Profile Picture Section -->
+<div class="flex flex-col items-center gap-4">
+<div class="relative">
+<div class="w-24 h-24 rounded-full bg-white/40 border border-white flex items-center justify-center overflow-hidden soft-elevation group cursor-pointer hover:bg-white/60 transition-all duration-500">
+<div class="flex flex-col items-center gap-0.5">
+<span class="material-symbols-outlined text-2xl text-primary/40 group-hover:text-primary/60 transition-colors">
+                                    add_a_photo
+                                </span>
+<span class="text-[9px] uppercase tracking-tighter text-primary/30 font-medium">הוספת תמונה</span>
+</div>
+</div>
+<button class="absolute bottom-0 right-0 bg-primary text-on-primary w-7 h-7 rounded-full shadow-md flex items-center justify-center hover:scale-110 transition-all duration-300 ring-2 ring-white/30" type="button">
+<span class="material-symbols-outlined text-[14px]">edit</span>
+</button>
+</div>
+<div class="flex gap-2">
+<button class="px-4 py-2 text-[10px] font-semibold tracking-wider text-primary bg-white/50 border border-primary/5 rounded-full flex items-center gap-1.5 hover:bg-white transition-all soft-elevation" type="button">
+<span class="material-symbols-outlined text-xs">photo_library</span>
+                            גלריה
+                        </button>
+<button class="px-4 py-2 text-[10px] font-semibold tracking-wider text-primary bg-white/50 border border-primary/5 rounded-full flex items-center gap-1.5 hover:bg-white transition-all soft-elevation" type="button">
+<span class="material-symbols-outlined text-xs">photo_camera</span>
+                            מצלמה
+                        </button>
+</div>
+</div>
+<!-- Fields Wrapper -->
+<div class="space-y-4">
+<!-- Name Field -->
+<div class="space-y-1.5">
+<label class="block text-right text-[11px] font-semibold tracking-wider text-secondary uppercase mr-1" for="full-name">
+                            שם מלא <span class="text-[9px] opacity-40 font-normal">(חובה)</span>
+</label>
+<div class="relative group">
+<input class="premium-input w-full px-4 py-3 bg-white/40 border border-transparent rounded-xl text-right ring-1 ring-black/5 focus:ring-primary/20 focus:bg-white transition-all outline-none placeholder:text-stone-300 text-sm font-body" id="full-name" name="full-name" placeholder="ישראל ישראלי" required="" type="text"/>
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-stone-300 group-focus-within:text-primary/40 transition-colors text-base" style="font-variation-settings: 'wght' 200;">
+                                person
+                            </span>
+</div>
+</div>
+<!-- Email Field -->
+<div class="space-y-1.5">
+<label class="block text-right text-[11px] font-semibold tracking-wider text-secondary uppercase mr-1" for="email">
+                            אימייל <span class="text-[9px] opacity-40 font-normal">(לא חובה)</span>
+</label>
+<div class="relative group">
+<input class="premium-input w-full px-4 py-3 bg-white/40 border border-transparent rounded-xl text-right ring-1 ring-black/5 focus:ring-primary/20 focus:bg-white transition-all outline-none placeholder:text-stone-300 text-sm font-body" dir="ltr" id="email" name="email" placeholder="example@email.com" type="email"/>
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-stone-300 group-focus-within:text-primary/40 transition-colors text-base" style="font-variation-settings: 'wght' 200;">
+                                mail
+                            </span>
+</div>
+</div>
+</div>
+<!-- Submit Button -->
+<div class="pt-2">
+<a class="w-full py-4 px-6 bg-primary text-on-primary font-bold tracking-[0.1em] rounded-xl text-xs uppercase soft-elevation hover:bg-primary/90 hover:scale-[1.01] active:scale-[0.99] transition-all duration-300 flex items-center justify-center gap-2 shadow-[0_10px_25px_-5px_rgba(119,90,25,0.3)] font-body" href="{{DATA:SCREEN:SCREEN_24}}">
+<span>הצטרפו לחגיגה</span>
+<span class="material-symbols-outlined text-base" style="font-variation-settings: 'FILL' 1;">
+                            celebration
+                        </span>
+</a>
+</div>
+</form>
+<!-- Secondary Action -->
+<div class="text-center pt-1">
+<p class="text-secondary/50 text-[10px] tracking-wide">
+                    כבר רשומים? 
+                    <a class="text-primary font-bold hover:text-primary/70 transition-colors underline underline-offset-4 decoration-primary/20 ml-1" href="#">כניסה לאלבום</a>
+</p>
+</div>
+</div>
+<!-- Footer -->
+<footer class="text-center space-y-3 mt-2">
+<div class="flex items-center justify-center gap-4 opacity-20">
+<div class="h-px w-6 bg-primary"></div>
+<span class="material-symbols-outlined text-primary text-[10px]" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<div class="h-px w-6 bg-primary"></div>
+</div>
+<p class="font-body italic text-on-surface/40 text-[10px]" style="word-spacing: 0.1rem;">
+                "ואהבת עולם אהבתיך"
+            </p>
+</footer>
+</main>
+<!-- Aesthetic Backdrop Image -->
+<div class="fixed inset-0 -z-10 opacity-10 pointer-events-none overflow-hidden">
+<img alt="Soft background" class="w-full h-full object-cover scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpQGyhu95lh9cqa1K58tWaA2qYY6pWAWPHXT7541oK9SHjXuB0T09lRC6cfyw0moI0yN7ZF7ecEVPaWA2cVO7BlTItiHZZ4YyhAMiExf_-2-BWCkoa0_z7cvRY_jf7hCi1_a1pLCS8gi7orTm6VDiO-X4ngYjmVQHv7HnfDkSNbb6BwGAvLRy6qJaOhSzA6SEyt8KewPLPkLoUh_r178ujs-yRoblVxsiDOjpcVVHX4GaW91HUi7gSf0DL92aNLFUEAgUPwgfmGsM"/>
+</div>
+</body></html>

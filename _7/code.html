@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="he"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Be+Vietnam+Pro:wght@300;400;500;700&amp;family=Heebo:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+          tailwind.config = {
+            darkMode: "class",
+            theme: {
+              extend: {
+                "colors": {
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#1b1c1a",
+                        "on-secondary-fixed": "#221a0e",
+                        "on-background": "#1b1c1a",
+                        "inverse-surface": "#30312e",
+                        "tertiary-fixed-dim": "#efbc98",
+                        "on-primary-fixed": "#261900",
+                        "on-error-container": "#93000a",
+                        "error-container": "#ffdad6",
+                        "primary-container": "#d4ad65",
+                        "error": "#ba1a1a",
+                        "primary": "#775a19",
+                        "on-secondary": "#ffffff",
+                        "secondary-fixed": "#f0e0cc",
+                        "on-tertiary-container": "#5f3d22",
+                        "on-error": "#ffffff",
+                        "surface-bright": "#fbf9f5",
+                        "on-primary-fixed-variant": "#5d4201",
+                        "surface-tint": "#775a19",
+                        "on-surface-variant": "#4d4635",
+                        "on-secondary-container": "#6e6353",
+                        "surface-container-low": "#f5f3ef",
+                        "primary-fixed": "#ffdea5",
+                        "surface": "#fbf9f5",
+                        "outline-variant": "#d0c5af",
+                        "on-tertiary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#613f24",
+                        "secondary-container": "#f0e0cc",
+                        "inverse-primary": "#e9c176",
+                        "background": "#fbf9f5",
+                        "outline": "#7f7663",
+                        "surface-container-high": "#eae8e4",
+                        "surface-container": "#efeeea",
+                        "tertiary-container": "#d9a986",
+                        "surface-dim": "#dbdad6",
+                        "secondary": "#675d4d",
+                        "on-tertiary-fixed": "#2f1501",
+                        "tertiary-fixed": "#ffdcc4",
+                        "surface-variant": "#e4e2de",
+                        "surface-container-highest": "#e4e2de",
+                        "secondary-fixed-dim": "#d3c4b1",
+                        "on-secondary-fixed-variant": "#4f4537",
+                        "tertiary": "#7c5639",
+                        "on-primary-container": "#5b4000",
+                        "inverse-on-surface": "#f2f0ed",
+                        "primary-fixed-dim": "#e9c176"
+                },
+                "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                },
+                "fontFamily": {
+                        "headline": ["Noto Serif"],
+                        "body": ["Heebo"],
+                        "label": ["Heebo"]
+                }
+              },
+            },
+          }
+    </script>
+<style>
+        body { font-family: 'Heebo', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .story-ring {
+            padding: 2px;
+            background: linear-gradient(135deg, #775a19, #d4ad65, #efbc98);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(12px);
+        }
+        
+        /* Drawer Transition Styles */
+        #nav-drawer {
+            transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            transform: translateX(100%);
+        }
+        #nav-drawer.open {
+            transform: translateX(0);
+        }
+        #drawer-overlay {
+            transition: opacity 0.3s ease;
+            opacity: 0;
+            pointer-events: none;
+        }
+        #drawer-overlay.open {
+            opacity: 1;
+            pointer-events: auto;
+        }
+    </style>
+<style>
+        body {
+          min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen pb-24">
+<!-- Navigation Drawer Overlay -->
+<div class="fixed inset-0 bg-black/40 z-[60]" id="drawer-overlay" onclick="toggleDrawer()"></div>
+<!-- Navigation Drawer -->
+<aside class="fixed top-0 right-0 h-full w-72 bg-surface-container-low z-[70] shadow-2xl flex flex-col" id="nav-drawer">
+<div class="p-6 flex justify-between items-center border-b border-outline-variant/30">
+<span class="text-xl font-serif italic text-primary" style="">תפריט</span>
+<button class="material-symbols-outlined text-outline" onclick="toggleDrawer()" style="">close</button>
+</div>
+<div class="flex flex-col py-4 font-body">
+<a class="flex items-center gap-4 px-6 py-4 hover:bg-surface-container transition-colors text-on-surface" href="#" style="">
+<span class="material-symbols-outlined text-primary" style="">photo_library</span>
+<span class="font-medium text-lg" style="">אלבום התמונות שלי</span>
+</a>
+<a class="flex items-center gap-4 px-6 py-4 hover:bg-surface-container transition-colors text-on-surface" href="#" style="">
+<span class="material-symbols-outlined text-primary" style="">favorite</span>
+<span class="font-medium text-lg" style="">אלבום של הזוג</span>
+</a>
+<div class="mt-4 pt-4 border-t border-outline-variant/20">
+<a class="flex items-center gap-4 px-6 py-4 hover:bg-error-container/20 transition-colors text-error" href="#" style="">
+<span class="material-symbols-outlined" style="">logout</span>
+<span class="font-medium text-lg" style="">התנתק</span>
+</a>
+</div>
+</div>
+</aside>
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky z-50 bg-[#fbf9f5] dark:bg-stone-950 flex flex-row justify-between items-center px-6 py-4">
+<!-- Menu icon on the right (first item in LTR, but RTL makes it visually right if using flex-row-reverse, but request asks for menu on top right specifically) -->
+<div class="flex items-center gap-3 flex-shrink-0 order-first">
+<span class="material-symbols-outlined text-[#775a19] dark:text-[#d4ad65] cursor-pointer hover:opacity-80 transition-opacity" onclick="toggleDrawer()" style="">menu</span>
+</div>
+<h1 class="text-2xl font-serif italic text-[#775a19] dark:text-[#d4ad65] font-notoSerif text-center leading-relaxed flex-grow" style="">Doron &amp; Chen </h1>
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-outline-variant/30 flex-shrink-0 order-last">
+<img alt="User Profile Portrait" class="w-full h-full object-cover" data-alt="close-up portrait of a woman with a gentle smile in soft natural morning light, elegant and sophisticated aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjPLJzN8qo71CP3iJEIc3d0e1gXu8OWBNunfoWmpB85g8R_WAdYyoXtpcZGuv-qqWAU9QRiUkhaasBumesnuAcsfsYC94zcEvqKtFkhnBTX7LaaalaJ4gKx1isJbfRQbEGoiI1m0AQncd157UweELids0kAbCMVEgxwoXZuQBXfLn42cuL5aV4zdRgImKUXqSjViK0JeW3e-Cf2TsbFP2dxgF2zTCOn9EbSyWFW94wRSHYTQGzNOBPekle7Lo4bm7Fl8YKvk_jHOM" style=""/>
+</div>
+</header>
+<main class="max-w-md mx-auto">
+<!-- Stories Section -->
+<section class="py-6 overflow-x-auto scrollbar-hide">
+<div class="flex flex-row-reverse gap-4 px-6">
+<!-- My Story -->
+<div class="flex flex-col items-center gap-2 flex-shrink-0">
+<div class="relative w-16 h-16 rounded-full p-[2px] bg-surface-container-high">
+<img alt="User" class="w-full h-full rounded-full object-cover border-2 border-surface" data-alt="profile photo of a woman in soft lighting for a social media story circle" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0sNZXCw20rua5uGDaCGGJxVZUIH2WLnis121tdLRZXt7Xm_nPT-CsfahEc9KePpj42p0ZgwUQfbxkx6aSreszlZn8g7xMlqJGzQLiz9RMp6ARDXbrsMFxsukbfUsUtp9IX55-dXHRgi_l4hWIN2VJoYxTpNGiy38jvloHoCCTsQJy9M9OuTCMCS4g6FijEqpALlUq2t_c2i9iMXtKlzI8PoIclyCZjQjtFQWSJXKP0ETriG8fe3y56WTr-obnIfCGHNDYKlZca1w" style=""/>
+<div class="absolute bottom-0 left-0 bg-primary text-on-primary rounded-full w-5 h-5 flex items-center justify-center border-2 border-surface">
+<span class="material-symbols-outlined text-[14px]" style="">add</span>
+</div>
+</div>
+<span class="text-xs font-medium text-on-surface-variant" style="">הסיפור שלי</span>
+</div>
+<!-- Active Stories -->
+<div class="flex flex-col items-center gap-2 flex-shrink-0">
+<div class="w-16 h-16 rounded-full story-ring p-[2px]">
+<img alt="אלון בן זקן" class="w-full h-full rounded-full object-cover border-2 border-surface" data-alt="Portrait of Alon Ben Zaken" src="https://lh3.googleusercontent.com/aida/ADBb0ujzXipeNPYQ2p1EdH3dEiSP5m7EZBoEICL7aFsT5IT4ntA9sPfssUAkdsw3icj-t-6FPWLi0xydiA27BGQf2W_GfJrmamZhIuStIadF2JLjxFScC5iS-TqL0E63aBz31Sxw4snHghh4e2rXweBG8pI5dJ618JyXg94PmEVpbqxJwqVa_MFlWwIm-DYgw7vUGwceWupWi3XKBzQWAoraGzYygF74vykPUKA4Q43DuuT6nMorkZ2YUELEAPd6wt2I7d1mhOTmpMa9Hw" style=""/>
+</div>
+<span class="text-xs font-medium text-on-surface-variant" style="">אלון בן זקן</span>
+</div>
+<div class="flex flex-col items-center gap-2 flex-shrink-0">
+<div class="w-16 h-16 rounded-full story-ring p-[2px]">
+<img alt="Portrait of a smiling woman" class="w-full h-full rounded-full object-cover border-2 border-surface" data-alt="Canvas Image 7311557631316011209" src="https://lh3.googleusercontent.com/aida/ADBb0uh-uPEiNtZ3Z6qTdeMBNdDkNvqCciSGWPZ-OeFfsBpbxcl-9eJO9-gIxKmiZ_HmIUdfiMid_g5TU6YWm1IfR0ns_m9S-zeh1wHAoXIb3c82NFzGtEBSiosVnQFr16a2gtdUMykOaiKL7ZAVM52T1GaOfszHsvgwPGZ6rIIRnWrEY0mLb2mv8Bhg4IqsvON0r28Ch9A1gCghRZllY7LNlsFm-VeNa_4dAlQEDxYX7vQrV4bee-iX-J-gIKMwrYX75Dnlaa85DFHY" style=""/>
+</div>
+<span class="text-xs font-medium text-on-surface-variant" style="">אביטל</span>
+</div>
+<div class="flex flex-col items-center gap-2 flex-shrink-0">
+<div class="w-16 h-16 rounded-full story-ring p-[2px]">
+<img alt="Eitan" class="w-full h-full rounded-full object-cover border-2 border-surface" data-alt="man in a tuxedo laughing at a wedding event portrait for social circle" src="https://lh3.googleusercontent.com/aida/ADBb0uj92cm33AIsAuVm8WpuOHjTL01XRvrlvwTYA6gYCFb6QrDxaQgvNuL0X0Icuxf8wBnqg8csDXzRxaeHNnRX72xcaCySXthkvieZBteWXkzQE3T8s8u58Rq12-B3ckX17dAms6Du3U7C-r7e4TquZ5-Wq73WNseHnOtoIW5gKeCQFI-iMr_ej6YVx0ercF4tLu-zWzs27SRzjh1yniIz118wFFxl8MFxPXTSHMF94U2ZBIWNTa1QULlZw-WurM1Od3iOll9gxIMZjQ" style=""/>
+</div>
+<span class="text-xs font-medium text-on-surface-variant" style="">איילת</span>
+</div>
+<div class="flex flex-col items-center gap-2 flex-shrink-0">
+<div class="w-16 h-16 rounded-full story-ring p-[2px]">
+<img alt="Adi" class="w-full h-full rounded-full object-cover border-2 border-surface" data-alt="Portrait of a woman with blonde highlights" src="https://lh3.googleusercontent.com/aida/ADBb0uiPpJguAXuMZKOZ6yfvNieZsqhZcAnedYaZll8k4V9hgbd0z5dnoSdeif8SHBnO0BRe6PLafZptg8xvzbNzNPUpG2oOPtMI_EOJ_7DnNeZgmuhOq4d28TGHdMXxw7C6Ixtp73GWP_N0GIbwSyuEykbMKM5HBU__B_gxMamXj44j5H9YOPm6JR2NQ5_Zj1-oejDPWsIWC8-JP0i0oBj4K_Qon3Rn7rj03ya1Wiot_XaY9fehGR5rO-rs3mW1hcTJ-KW3DdKgE9T4RA" style=""/>
+</div>
+<span class="text-xs font-medium text-on-surface-variant" style="">מאי</span>
+</div>
+</div>
+</section>
+<!-- Main Feed -->
+<section class="space-y-8 px-4">
+<!-- Feed Item 1 -->
+<article class="rounded-xl overflow-hidden bg-surface-container-lowest">
+<div class="flex flex-row-reverse items-center justify-between p-4">
+<div class="flex flex-row-reverse items-center gap-3">
+<img alt="Maya" class="w-8 h-8 rounded-full object-cover" data-alt="small profile icon of a wedding guest" src="https://lh3.googleusercontent.com/aida/ADBb0uhdr4C-vYSUO_bumEDIf1cvEIPkqXgC5OMPs0HpWRajtgOB21m2X2UMcoAO6vw1UZQ9fRE4OzmoR5YSwE192JBuCS6GCL_an6gIMdSNT2UlJx5HO87vrm-DSFJ8yY9k4q2oY9Mw8xIxY0t34_9ygSg_YBLwPPrUU74WDWPJ3Z_1N0ovh6rC7-P1926SjhKvUY1ordQ39GihFhU2QIy02Ok-CLMtcaP4Y7RnIzEaObhjJsiULTAnE4n8Px_FseiksJGJj-LVvNWoqQ" style=""/>
+<div class="flex flex-col items-end">
+<span class="text-sm font-bold text-on-surface" style="">דניאל</span>
+<span class="text-[10px] text-on-surface-variant" style="">לפני 15 דקות</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline" style="">more_horiz</span>
+</div>
+<div class="aspect-[4/5] w-full">
+<img alt="Wedding couple on a cliff" class="w-full h-full object-cover" data-alt="A bride and groom holding hands and looking at each other while standing on a grassy cliff overlooking the ocean under a cloudy sky." src="https://lh3.googleusercontent.com/aida/ADBb0ujby6es_Zj1illMTk9-Q38xvoum8ZDwxP29jeMAne_ccR68LCFh4KdBw3LI1r-7xEdqFCuFgggA5qVbXnsKWIWBgu2dVXyTFZ-HubX11zrGQ7OyinNY6U5t_xzF2moTlWoEAmwOb8-RGb4eWGNJOR3GkzIJP8HSgpVfq1vh6eI4pJYekPlu-9zv4WrqEhZiRPtewCkRtvj7XmutmuJ_Z_KLWUtUF1_5z4cnX52koOwJ5-pwXQ2654ve9dQvciSVSejXHHrGVg-8jg" style=""/>
+</div>
+<div class="p-4 flex flex-row-reverse justify-between items-center">
+<div class="flex flex-row-reverse gap-4">
+<span class="material-symbols-outlined text-tertiary" style="">favorite</span>
+<span class="material-symbols-outlined text-outline" style="">chat_bubble</span>
+<span class="material-symbols-outlined text-outline" style="">send</span>
+</div>
+<span class="material-symbols-outlined text-outline" style="">bookmark</span>
+</div>
+</article>
+<!-- Feed Item 2 -->
+<article class="rounded-xl overflow-hidden bg-surface-container-lowest">
+<div class="flex flex-row-reverse items-center justify-between p-4">
+<div class="flex flex-row-reverse items-center gap-3">
+<img alt="Eitan" class="w-8 h-8 rounded-full object-cover" data-alt="small profile icon of a wedding guest" src="https://lh3.googleusercontent.com/aida/ADBb0ujFjVnSyJG2NGTWICUdtiX17PoNDOFK2cWGJHMsCpETkSCMycD5FzJ27phVfJSECMvcrivKBtjOBZw2KBxTWd0eal-yehwgTiliTYTv-1cHYuVZ8ahT2tyQcCX-qwR6WZruGTyu28fRxvhzo6rPT42CdAwzwtAQTMjSEvnKrEzYFWYdI6s1cnPZcwBeegUExRNZBMAXsSPtlTgqdRYCXQILCDekzaFF0OyiQEfqEw7SQmsSdSGreDhkhHARhuVK0mSmFWkIFHTa0A" style=""/>
+<div class="flex flex-col items-end">
+<span class="text-sm font-bold text-on-surface" style="">דניאל</span>
+<span class="text-[10px] text-on-surface-variant" style="">לפני שעה</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline" style="">more_horiz</span>
+</div>
+<div class="aspect-square w-full">
+<img alt="Wedding couple under a torii gate" class="w-full h-full object-cover" data-alt="A romantic couple in wedding attire standing together under a traditional Japanese torii gate, surrounded by blooming cherry blossoms in soft sunlight." src="https://lh3.googleusercontent.com/aida/ADBb0uhexGI09XZ1Lxw9dN3URXFsUnbNRYdM-Fl2HJU-n6h4pMe1j8X_skjmpXpxRl_fE2SiaVkvRd8WNRzSCn3X8R3kwZmvT23GucBXKyp5dftzHJeJgHPBAP7h2e-u7BtzckuYNBr8OUBXWbu0AJUr6LFg5LXiqmJKLUYgrhYU38H_tnP9p3iYm_8mxgN_zqc7zqhROYCXVPsNnVB7hTjbB0C43pmatd1tmi1us4qgk52WNJUANKTYs94RtLqfeGka2cM4jQb43hdZ1w" style=""/>
+</div>
+<div class="p-4 flex flex-row-reverse justify-between items-center">
+<div class="flex flex-row-reverse gap-4">
+<span class="material-symbols-outlined text-outline" style="">favorite</span>
+<span class="material-symbols-outlined text-outline" style="">chat_bubble</span>
+<span class="material-symbols-outlined text-outline" style="">send</span>
+</div>
+<span class="material-symbols-outlined text-outline" style="">bookmark</span>
+</div>
+</article>
+</section>
+</main>
+<!-- Floating Action Button -->
+<button class="fixed bottom-24 right-6 w-14 h-14 bg-gradient-to-tr from-[#775a19] to-[#d4ad65] text-on-primary rounded-full shadow-[0_4px_24px_rgba(119,90,25,0.2)] flex items-center justify-center transition-transform hover:scale-105 active:scale-95 z-40" style="">
+<span class="material-symbols-outlined text-3xl" style='font-variation-settings: "FILL" 1;'>photo_camera</span>
+</button>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 rounded-t-3xl border-t border-[#d0c5af]/15 bg-[#fbf9f5]/60 backdrop-blur-xl shadow-[0_-4px_24px_rgba(119,90,25,0.06)]">
+<div class="flex flex-row-reverse justify-around items-center px-4 pb-6 pt-3 w-full"><!-- Gallery Active -->
+<a class="flex flex-col items-center justify-center bg-gradient-to-tr from-[#775a19] to-[#d4ad65] text-white rounded-xl px-5 py-2 scale-98 transition-all duration-200" href="{{DATA:SCREEN:SCREEN_72}}" style="">
+<span class="material-symbols-outlined" style="">grid_view</span>
+<span class="font-beVietnamPro text-[12px] font-medium tracking-wide" style="">גלריה</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#7c5639] dark:text-stone-400 opacity-70 hover:scale-105 transition-transform" href="#" style="">
+<span class="material-symbols-outlined" style="">add_circle</span>
+<span class="font-beVietnamPro text-[12px] font-medium tracking-wide" style="">העלאה</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#7c5639] dark:text-stone-400 opacity-70 hover:scale-105 transition-transform" href="#" style="">
+<span class="material-symbols-outlined" style="">info</span>
+<span class="font-beVietnamPro text-[12px] font-medium tracking-wide" style="">הפריטים שלי</span>
+</a></div>
+</nav>
+<script>
+    function toggleDrawer() {
+        const drawer = document.getElementById('nav-drawer');
+        const overlay = document.getElementById('drawer-overlay');
+        drawer.classList.toggle('open');
+        overlay.classList.toggle('open');
+    }
+</script>
+</body></html>

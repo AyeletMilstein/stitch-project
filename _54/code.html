@@ -1,0 +1,163 @@
+<!DOCTYPE html><html dir="rtl" lang="he"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&amp;family=Be+Vietnam+Pro:wght@300;400;500;600&amp;family=Heebo:wght@300;400;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary": "#ffffff",
+                    "primary-fixed-dim": "#e9c176",
+                    "outline-variant": "#d0c5af",
+                    "primary-container": "#d4ad65",
+                    "error-container": "#ffdad6",
+                    "tertiary-container": "#d9a986",
+                    "on-primary": "#ffffff",
+                    "secondary-fixed-dim": "#d3c4b1",
+                    "surface-container": "#efeeea",
+                    "on-surface": "#1b1c1a",
+                    "primary-fixed": "#ffdea5",
+                    "secondary-container": "#f0e0cc",
+                    "surface-variant": "#e4e2de",
+                    "on-error": "#ffffff",
+                    "on-tertiary-fixed-variant": "#613f24",
+                    "primary": "#775a19",
+                    "on-secondary-fixed": "#221a0e",
+                    "on-tertiary": "#ffffff",
+                    "on-primary-fixed": "#261900",
+                    "inverse-on-surface": "#f2f0ed",
+                    "outline": "#7f7663",
+                    "on-tertiary-container": "#5f3d22",
+                    "on-primary-fixed-variant": "#5d4201",
+                    "surface-dim": "#dbdad6",
+                    "tertiary-fixed-dim": "#efbc98",
+                    "surface": "#fbf9f5",
+                    "tertiary-fixed": "#ffdcc4",
+                    "error": "#ba1a1a",
+                    "surface-bright": "#fbf9f5",
+                    "background": "#fbf9f5",
+                    "secondary": "#675d4d",
+                    "on-background": "#1b1c1a",
+                    "inverse-primary": "#e9c176",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-tint": "#775a19",
+                    "secondary-fixed": "#f0e0cc",
+                    "surface-container-highest": "#e4e2de",
+                    "on-tertiary-fixed": "#2f1501",
+                    "on-surface-variant": "#4d4635",
+                    "on-secondary-fixed-variant": "#4f4537",
+                    "on-secondary-container": "#6e6353",
+                    "surface-container-low": "#f5f3ef",
+                    "surface-container-high": "#eae8e4",
+                    "on-error-container": "#93000a",
+                    "inverse-surface": "#30312e",
+                    "on-primary-container": "#5b4000",
+                    "tertiary": "#7c5639"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Be Vietnam Pro"],
+                    "label": ["Be Vietnam Pro"],
+                    "heebo": ["Heebo", "sans-serif"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .story-gradient-overlay {
+            background: linear-gradient(to bottom, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0) 20%, rgba(0,0,0,0) 80%, rgba(0,0,0,0.6) 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background font-heebo text-on-surface overflow-hidden">
+<!-- Story Viewer Container -->
+<main class="relative h-screen w-full max-w-md mx-auto overflow-hidden bg-black shadow-2xl">
+<!-- Full Screen Background Image -->
+<div class="absolute inset-0">
+<img alt="Wedding couple on a bridge in Venice" class="w-full h-full object-cover" data-alt="Candid vertical shot of a bride and groom laughing together under a floral canopy during golden hour sunset with soft warm lighting" src="https://lh3.googleusercontent.com/aida/ADBb0ui8gaJoOH3p2Dofkd7y6vFGwiMPHerVxgHwRk88sWXNETSC4SVsjdztZW0MdQJ6IlQjvMqHNdtSxcLwIBrbozDNDxv12zBV8-wIWiK2e8InxZRmzm0XeHMI-o4eVIcCruURc8sMZODdVWN7dPz2KxvS7HRQou58BpogIwWZU-FJ_348549AQX1HmO42qQMPWP7LBVlHYHRfwQW-b5STzrZNP-E1Oy79hvMN2Z1_p8YQRAa8PXTOMMzOPkngeggmj7_qyXrYd6yFLQ" style="">
+<div class="absolute inset-0 story-gradient-overlay"></div>
+</div>
+<!-- Top UI Layer -->
+<header class="relative z-10 px-4 pt-4">
+<!-- Progress Bars -->
+<div class="flex flex-row-reverse gap-1 mb-4">
+<div class="h-[2px] flex-1 bg-white rounded-full"></div>
+<div class="h-[2px] flex-1 bg-white/40 rounded-full"></div>
+<div class="h-[2px] flex-1 bg-white/40 rounded-full"></div>
+<div class="h-[2px] flex-1 bg-white/40 rounded-full"></div>
+</div>
+<!-- Header Controls -->
+<div class="flex flex-row-reverse items-center justify-between">
+<!-- User Info (Right Aligned in RTL) -->
+<div class="flex flex-row-reverse items-center gap-3">
+<div class="w-10 h-10 rounded-full border-2 border-primary-fixed p-[2px]">
+<img alt="User Avatar" class="w-full h-full object-cover rounded-full" data-alt="Close-up portrait of a young man with a friendly smile, natural lighting, outdoor setting" src="https://lh3.googleusercontent.com/aida/ADBb0ujcCxMhyKrcySnNxZVwbLltZ86UXCoEZWs6IDNga8nsPzKt6uJ9DgQfNOCanKEOvYiTx1ayFOgrWrz8GOm2YFoFWOJayTFrWm6Ea3n40-E_enqJHj_FBUa7dyEAQUUESBH7_fldb1glpgummrxnk0xeauG1RxMg-TIHC1xSALQbYgG1IOe4s2C8YZ25WIAVz99DWGoRxPfW4HDe9WJ6ymorgdKhxEQYE8f6uj3bpmVkoIKmV2Zs303s6Q-wXjKKtjuFjJ4FSLlSbA" style="">
+</div>
+<span class="text-white font-bold text-lg drop-shadow-sm" style="">אלון בן זקן<br></span>
+<span class="text-white/70 text-sm drop-shadow-sm" style="">2 ש׳</span>
+</div>
+<!-- Close Button (Left Aligned in RTL) -->
+<button class="w-10 h-10 flex items-center justify-center text-white/90 hover:text-white transition-colors active:scale-95" style="">
+<span class="material-symbols-outlined text-3xl" data-icon="close" style="">close</span>
+</button>
+</div>
+</header>
+<!-- Centered Story Content Area (Optional Interaction Zone) -->
+<div class="absolute inset-0 flex items-center justify-between pointer-events-none px-4">
+<!-- Navigation Areas -->
+<div aria-label="Previous story" class="w-1/3 h-2/3 pointer-events-auto cursor-pointer"></div>
+<div aria-label="Next story" class="w-1/3 h-2/3 pointer-events-auto cursor-pointer"></div>
+</div>
+<!-- Bottom UI Layer -->
+<footer class="absolute bottom-0 left-0 right-0 z-10 p-6 pb-10">
+<div class="flex flex-row-reverse items-center gap-4">
+<!-- Message Input -->
+<div class="flex-1 relative">
+<input class="w-full bg-black/20 backdrop-blur-md border border-white/20 rounded-full px-6 py-3 text-white placeholder-white/60 focus:outline-none focus:ring-1 focus:ring-primary-fixed transition-all text-right font-heebo" placeholder="שלח הודעה..." type="text">
+</div>
+<!-- Like Button -->
+<button class="w-12 h-12 flex items-center justify-center text-white/90 hover:text-white transition-all transform hover:scale-110 active:scale-90" style="">
+<span class="material-symbols-outlined text-3xl" data-icon="favorite" style="">favorite</span>
+</button>
+<!-- Share Button (Extra luxury touch) -->
+<button class="w-10 h-10 flex items-center justify-center text-white/90 hover:text-white transition-all transform hover:scale-110 active:scale-90" style="">
+<span class="material-symbols-outlined text-2xl" data-icon="send" style="">send</span>
+</button>
+</div>
+</footer>
+<!-- Glassmorphism Floating Badge -->
+<div class="absolute bottom-24 right-6 z-10">
+<div class="bg-surface-container-lowest/10 backdrop-blur-xl px-4 py-2 rounded-full border border-white/10 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-fixed text-sm" data-icon="auto_awesome" style="font-variation-settings: &quot;FILL&quot; 1;">auto_awesome</span>
+<span class="text-white text-xs font-light tracking-wide" style="">THE HEIRLOOM</span>
+</div>
+</div>
+</main>
+<!-- Sidebar Navigation - Suppression check: This is a task-focused Story screen, typically we hide main nav. 
+         However, providing a "Back to Gallery" subtle trigger as per the Design System's focus on curated moments. -->
+<nav class="hidden md:flex fixed right-6 top-1/2 -translate-y-1/2 flex-col gap-6 z-50">
+<button class="w-12 h-12 rounded-full bg-surface-container-lowest shadow-lg flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all" style="">
+<span class="material-symbols-outlined" data-icon="arrow_forward_ios" style="">arrow_forward_ios</span>
+</button>
+</nav>
+</body></html>

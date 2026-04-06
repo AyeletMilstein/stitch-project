@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="he"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Be+Vietnam+Pro:wght@300;400;500;700&amp;family=Heebo:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-lowest": "#ffffff",
+                    "on-surface": "#1b1c1a",
+                    "on-secondary-fixed": "#221a0e",
+                    "on-background": "#1b1c1a",
+                    "inverse-surface": "#30312e",
+                    "tertiary-fixed-dim": "#efbc98",
+                    "on-primary-fixed": "#261900",
+                    "on-error-container": "#93000a",
+                    "error-container": "#ffdad6",
+                    "primary-container": "#d4ad65",
+                    "error": "#ba1a1a",
+                    "primary": "#775a19",
+                    "on-secondary": "#ffffff",
+                    "secondary-fixed": "#f0e0cc",
+                    "on-tertiary-container": "#5f3d22",
+                    "on-error": "#ffffff",
+                    "surface-bright": "#fbf9f5",
+                    "on-primary-fixed-variant": "#5d4201",
+                    "surface-tint": "#775a19",
+                    "on-surface-variant": "#4d4635",
+                    "on-secondary-container": "#6e6353",
+                    "surface-container-low": "#f5f3ef",
+                    "primary-fixed": "#ffdea5",
+                    "surface": "#fbf9f5",
+                    "outline-variant": "#d0c5af",
+                    "on-tertiary": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-fixed-variant": "#613f24",
+                    "secondary-container": "#f0e0cc",
+                    "inverse-primary": "#e9c176",
+                    "background": "#fbf9f5",
+                    "outline": "#7f7663",
+                    "surface-container-high": "#eae8e4",
+                    "surface-container": "#efeeea",
+                    "tertiary-container": "#d9a986",
+                    "surface-dim": "#dbdad6",
+                    "secondary": "#675d4d",
+                    "on-tertiary-fixed": "#2f1501",
+                    "tertiary-fixed": "#ffdcc4",
+                    "surface-variant": "#e4e2de",
+                    "surface-container-highest": "#e4e2de",
+                    "secondary-fixed-dim": "#d3c4b1",
+                    "on-secondary-fixed-variant": "#4f4537",
+                    "tertiary": "#7c5639",
+                    "on-primary-container": "#5b4000",
+                    "inverse-on-surface": "#f2f0ed",
+                    "primary-fixed-dim": "#e9c176"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Heebo"],
+                    "label": ["Heebo"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Heebo', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .story-ring {
+            padding: 2px;
+            background: linear-gradient(135deg, #775a19, #d4ad65, #efbc98);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(12px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky z-50 bg-[#fbf9f5] dark:bg-stone-950 flex flex-row-reverse justify-between items-center px-6 py-4">
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-outline-variant/30 flex-shrink-0">
+<img alt="User Profile Portrait" class="w-full h-full object-cover" data-alt="close-up portrait of a woman with a gentle smile in soft natural morning light, elegant and sophisticated aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjPLJzN8qo71CP3iJEIc3d0e1gXu8OWBNunfoWmpB85g8R_WAdYyoXtpcZGuv-qqWAU9QRiUkhaasBumesnuAcsfsYC94zcEvqKtFkhnBTX7LaaalaJ4gKx1isJbfRQbEGoiI1m0AQncd157UweELids0kAbCMVEgxwoXZuQBXfLn42cuL5aV4zdRgImKUXqSjViK0JeW3e-Cf2TsbFP2dxgF2zTCOn9EbSyWFW94wRSHYTQGzNOBPekle7Lo4bm7Fl8YKvk_jHOM" style=""/>
+</div>
+<h1 class="text-2xl font-serif italic text-[#775a19] dark:text-[#d4ad65] font-notoSerif text-center leading-relaxed flex-grow" style="">Doron &amp; Chen </h1>
+<div class="flex items-center gap-3 flex-shrink-0">
+<span class="material-symbols-outlined text-[#775a19] dark:text-[#d4ad65] cursor-pointer hover:opacity-80 transition-opacity" style="">menu</span>
+</div>
+</header>
+<main class="max-w-md mx-auto">
+<!-- Stories Section -->
+<section class="py-6 overflow-x-auto scrollbar-hide">
+<div class="flex flex-row-reverse gap-4 px-6">
+<!-- My Story -->
+<div class="flex flex-col items-center gap-2 flex-shrink-0">
+<div class="relative w-16 h-16 rounded-full p-[2px] bg-surface-container-high">
+<img alt="User" class="w-full h-full rounded-full object-cover border-2 border-surface" data-alt="profile photo of a woman in soft lighting for a social media story circle" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0sNZXCw20rua5uGDaCGGJxVZUIH2WLnis121tdLRZXt7Xm_nPT-CsfahEc9KePpj42p0ZgwUQfbxkx6aSreszlZn8g7xMlqJGzQLiz9RMp6ARDXbrsMFxsukbfUsUtp9IX55-dXHRgi_l4hWIN2VJoYxTpNGiy38jvloHoCCTsQJy9M9OuTCMCS4g6FijEqpALlUq2t_c2i9iMXtKlzI8PoIclyCZjQjtFQWSJXKP0ETriG8fe3y56WTr-obnIfCGHNDYKlZca1w" style=""/>
+<div class="absolute bottom-0 left-0 bg-primary text-on-primary rounded-full w-5 h-5 flex items-center justify-center border-2 border-surface">
+<span class="material-symbols-outlined text-[14px]" style="">add</span>
+</div>
+</div>
+<span class="text-xs font-medium text-on-surface-variant" style="">הסיפור שלי</span>
+</div>
+<!-- Active Stories -->
+<div class="flex flex-col items-center gap-2 flex-shrink-0">
+<div class="w-16 h-16 rounded-full story-ring p-[2px]">
+<img alt="אלון בן זקן" class="w-full h-full rounded-full object-cover border-2 border-surface" data-alt="Portrait of Alon Ben Zaken" src="https://lh3.googleusercontent.com/aida/ADBb0uhneh7fCIeeFlqN7sbwhlJS51-gBzUdJkZquvRi_oorNTUZGGnEJZyBxQI2zC5F6ADMBJFs54U_SSi0hU88G28-pH5x4efxG6CGw5ALrBXjPmUsKPWj4o2xb6Uy6XGEyidpqx7bDWAgShSfAIHrpp--w0os04LIr-eiOAmlKuyqusFYZ_Fup7F5dvPSCRczIzQiIU6KjT812S06Mp0EGFNelZyNZqvlHDyU2sbpKIb7YyIIUwp1T_u_oREyervoPy_kBTrR0z4X" style=""/>
+</div>
+<span class="text-xs font-medium text-on-surface-variant" style="">אלון בן זקן</span>
+</div>
+<div class="flex flex-col items-center gap-2 flex-shrink-0">
+<div class="w-16 h-16 rounded-full story-ring p-[2px]">
+<img alt="Portrait of a smiling woman" class="w-full h-full rounded-full object-cover border-2 border-surface" data-alt="Canvas Image 3283562991138441945" src="https://lh3.googleusercontent.com/aida/ADBb0ugz_qtn3Z_3tj6e-RqT7psi0r9zflB9LKYbPInGzRyb_YcERh9IlO-z5lN1J1mQ2f106ousZRLvfOxTNmgpvj-ltLVFFwgOzg8aNQWDGk-ySod_kFPs_BbfKsGcW3PriMbk7kXqcQFFBpUrkMfqlvXIPNRPjvEfzDvBx_DWJoAnhTey9gMTm9-MJoFFt4VmkQi4COmp-fHfRuzWYq0hp_P1oGF6jgSUwLqp2yguz232BgfrZh5YTRdwF3oHrd6qIMcQBxvfieHoEg" style=""/>
+</div>
+<span class="text-xs font-medium text-on-surface-variant" style="">אביטל</span>
+</div>
+<div class="flex flex-col items-center gap-2 flex-shrink-0">
+<div class="w-16 h-16 rounded-full story-ring p-[2px]">
+<img alt="Eitan" class="w-full h-full rounded-full object-cover border-2 border-surface" data-alt="man in a tuxedo laughing at a wedding event portrait for social circle" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDadh7xSikYxRe4kFK5YTTogxztgSH6tdUFaE9a2sLU1wTPsz7GLPJnB3nEp1bybDqIX0616vPKKkzx37azTtqsnhFFETWvExq4J2PRWXDantZHQoxwZGSJ2e27rKpsEWNPrkKKhznAPF0GZ4hICrIrrH9Q3aOGswrmXJfwcdTGy4oImT_Ea_u8vhQIoF0fUqGasc1du5tYdipaOPWH_90YoZZWEf7rRw2YQF9EW4qqUdgl1zAYQQEpBa1fbq-whyU92d4LqzKW6bw" style=""/>
+</div>
+<span class="text-xs font-medium text-on-surface-variant" style="">איילת</span>
+</div>
+<div class="flex flex-col items-center gap-2 flex-shrink-0">
+<div class="w-16 h-16 rounded-full story-ring p-[2px]">
+<img alt="Adi" class="w-full h-full rounded-full object-cover border-2 border-surface" data-alt="bridesmaid holding bouquet portrait for social media circle" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvZ9B8uFKznH2ziZuME28uBL6i81SE9vTIqZvthPJXJShxxJgndwJ35TwkHDFsa-wj3q_-6NI0m80O1EITkRMPs9R3Av5eU4Z6MVax2yPllEadRZ6d227fAlpQJcPa4nYmHVXka09V_MOnCuxsxuv7utQBJ3vWpH8xvw1vmvtUehnDIkFUvMnZ9lJiYqTZC2E74oSKsgL-9F16xMCBOriYPEAzYOj1bzLGT7VGQ5F8g3R8Vl6glvZLBwtm05zjhbR76amR-r_uUic" style=""/>
+</div>
+<span class="text-xs font-medium text-on-surface-variant" style="">מאי</span>
+</div>
+</div>
+</section>
+<!-- Main Feed -->
+<section class="space-y-8 px-4">
+<!-- Feed Item 1 -->
+<article class="rounded-xl overflow-hidden bg-surface-container-lowest">
+<div class="flex flex-row-reverse items-center justify-between p-4">
+<div class="flex flex-row-reverse items-center gap-3">
+<img alt="Maya" class="w-8 h-8 rounded-full object-cover" data-alt="small profile icon of a wedding guest" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKtt5oVGRVMIAl2Xqntm90C28t9pv9_VTWt3ZtNb71rtuhtGHlLHNF56eFCQXvX1SzReFM4Dh0hU4v5decCN3G68ViuvOmCfOII3g9_uXyvehwibuUjHbFuwtPLJq9rPO9Ji-AM6rmOxevAp4jTY8NXrTrkGyT8Rdb0N8WVjU860Ei5QJd5ZxVyxQOERT3KQy42u9sZzvUnXmqBVxlRl6UjciqLqA6a7oUoBRkty7zUaSYmtpCqR-yg88L3HN9hIn4z4DxcE_Fcu4" style=""/>
+<div class="flex flex-col items-end">
+<span class="text-sm font-bold text-on-surface" style="">דניאל</span>
+<span class="text-[10px] text-on-surface-variant" style="">לפני 15 דקות</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline" style="">more_horiz</span>
+</div>
+<div class="aspect-[4/5] w-full">
+<img alt="Wedding couple on a cliff" class="w-full h-full object-cover" data-alt="A bride and groom holding hands and looking at each other while standing on a grassy cliff overlooking the ocean under a cloudy sky." src="https://lh3.googleusercontent.com/aida/ADBb0ujby6es_Zj1illMTk9-Q38xvoum8ZDwxP29jeMAne_ccR68LCFh4KdBw3LI1r-7xEdqFCuFgggA5qVbXnsKWIWBgu2dVXyTFZ-HubX11zrGQ7OyinNY6U5t_xzF2moTlWoEAmwOb8-RGb4eWGNJOR3GkzIJP8HSgpVfq1vh6eI4pJYekPlu-9zv4WrqEhZiRPtewCkRtvj7XmutmuJ_Z_KLWUtUF1_5z4cnX52koOwJ5-pwXQ2654ve9dQvciSVSejXHHrGVg-8jg" style=""/>
+</div>
+<div class="p-4 flex flex-row-reverse justify-between items-center">
+<div class="flex flex-row-reverse gap-4">
+<span class="material-symbols-outlined text-tertiary" style="">favorite</span>
+<span class="material-symbols-outlined text-outline" style="">chat_bubble</span>
+<span class="material-symbols-outlined text-outline" style="">send</span>
+</div>
+<span class="material-symbols-outlined text-outline" style="">bookmark</span>
+</div>
+</article>
+<!-- Feed Item 2 -->
+<article class="rounded-xl overflow-hidden bg-surface-container-lowest">
+<div class="flex flex-row-reverse items-center justify-between p-4">
+<div class="flex flex-row-reverse items-center gap-3">
+<img alt="Eitan" class="w-8 h-8 rounded-full object-cover" data-alt="small profile icon of a wedding guest" src="https://lh3.googleusercontent.com/aida-public/AB6AXuApd8Jf6WS4ngP7cdQ95k6Fh7SSdqlqbpGKC62JwnhrT5pkHaAlxsve10E_r2OreCZt1LC6aT0Vn5qjHFbpA0f8_wWvL4HzvFK37y8Txcyvuuve8dyo-I1l23SOMzBHF5TW0PgXJWNdokZTiIILGQYDL5dGBMMP6umJLoZ5cSSeUpDjLgLgnnVRz_8Xtd5cdwfKjEGz7Trk7xy7K1fE2WF0GMf5qt7xy4IXq9bCnULGkdw2pfYlKC7yUb8rKcABEF2yGyVmHnX4aeQ" style=""/>
+<div class="flex flex-col items-end">
+<span class="text-sm font-bold text-on-surface" style="">דניאל</span>
+<span class="text-[10px] text-on-surface-variant" style="">לפני שעה</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline" style="">more_horiz</span>
+</div>
+<div class="aspect-square w-full">
+<img alt="Wedding couple under a torii gate" class="w-full h-full object-cover" data-alt="A romantic couple in wedding attire standing together under a traditional Japanese torii gate, surrounded by blooming cherry blossoms in soft sunlight." src="https://lh3.googleusercontent.com/aida/ADBb0uhexGI09XZ1Lxw9dN3URXFsUnbNRYdM-Fl2HJU-n6h4pMe1j8X_skjmpXpxRl_fE2SiaVkvRd8WNRzSCn3X8R3kwZmvT23GucBXKyp5dftzHJeJgHPBAP7h2e-u7BtzckuYNBr8OUBXWbu0AJUr6LFg5LXiqmJKLUYgrhYU38H_tnP9p3iYm_8mxgN_zqc7zqhROYCXVPsNnVB7hTjbB0C43pmatd1tmi1us4qgk52WNJUANKTYs94RtLqfeGka2cM4jQb43hdZ1w" style=""/>
+</div>
+<div class="p-4 flex flex-row-reverse justify-between items-center">
+<div class="flex flex-row-reverse gap-4">
+<span class="material-symbols-outlined text-outline" style="">favorite</span>
+<span class="material-symbols-outlined text-outline" style="">chat_bubble</span>
+<span class="material-symbols-outlined text-outline" style="">send</span>
+</div>
+<span class="material-symbols-outlined text-outline" style="">bookmark</span>
+</div>
+</article>
+</section>
+</main>
+<!-- Floating Action Button -->
+<button class="fixed bottom-24 right-6 w-14 h-14 bg-gradient-to-tr from-[#775a19] to-[#d4ad65] text-on-primary rounded-full shadow-[0_4px_24px_rgba(119,90,25,0.2)] flex items-center justify-center transition-transform hover:scale-105 active:scale-95 z-40" style="">
+<span class="material-symbols-outlined text-3xl" style='font-variation-settings: "FILL" 1;'>photo_camera</span>
+</button>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 rounded-t-3xl border-t border-[#d0c5af]/15 bg-[#fbf9f5]/60 backdrop-blur-xl shadow-[0_-4px_24px_rgba(119,90,25,0.06)]">
+<div class="flex flex-row-reverse justify-around items-center px-4 pb-6 pt-3 w-full">
+<!-- Gallery Active -->
+<a class="flex flex-col items-center justify-center bg-gradient-to-tr from-[#775a19] to-[#d4ad65] text-white rounded-xl px-5 py-2 scale-98 transition-all duration-200" href="{{DATA:SCREEN:SCREEN_12}}" style="">
+<span class="material-symbols-outlined" style="">grid_view</span>
+<span class="font-beVietnamPro text-[12px] font-medium tracking-wide" style="">גלריה</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#7c5639] dark:text-stone-400 opacity-70 hover:scale-105 transition-transform" href="#" style="">
+<span class="material-symbols-outlined" style="">add_circle</span>
+<span class="font-beVietnamPro text-[12px] font-medium tracking-wide" style="">העלאה</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#7c5639] dark:text-stone-400 opacity-70 hover:scale-105 transition-transform" href="#" style="">
+<span class="material-symbols-outlined" style="">info</span>
+<span class="font-beVietnamPro text-[12px] font-medium tracking-wide" style="">פרטים</span>
+</a>
+</div>
+</nav>
+</body></html>
